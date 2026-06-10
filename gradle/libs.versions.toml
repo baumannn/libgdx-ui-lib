@@ -1,0 +1,8 @@
+[versions]
+
+gdx = "1.14.0"
+
+
+[libraries]
+
+gdx = { module = "com.badlogicgames.gdx:gdx", version.ref = "gdx" }
